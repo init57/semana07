@@ -1,0 +1,10 @@
+D:\colas\bin\Debug\colas.exe.config
+D:\colas\bin\Debug\colas.exe
+D:\colas\bin\Debug\colas.pdb
+D:\colas\obj\Debug\colas.csproj.AssemblyReference.cache
+D:\colas\obj\Debug\colas.Form1.resources
+D:\colas\obj\Debug\colas.Properties.Resources.resources
+D:\colas\obj\Debug\colas.csproj.GenerateResource.cache
+D:\colas\obj\Debug\colas.csproj.CoreCompileInputs.cache
+D:\colas\obj\Debug\colas.exe
+D:\colas\obj\Debug\colas.pdb

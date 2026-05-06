@@ -1,0 +1,14 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace colas
+{
+    internal class Nodo
+    {
+        public string nombre;
+        public Nodo siguiente;
+    }
+}
